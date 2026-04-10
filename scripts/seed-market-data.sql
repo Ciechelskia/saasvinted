@@ -1,0 +1,21 @@
+-- Données de test pour valider le pricing
+INSERT INTO public.market_data (brand, category, size, condition, price, is_active) VALUES
+('Nike', 'Sneakers', '42', 'tres_bon_etat', 45.00, true),
+('Nike', 'Sneakers', '42', 'tres_bon_etat', 52.00, true),
+('Nike', 'Sneakers', '42', 'tres_bon_etat', 38.00, true),
+('Nike', 'Sneakers', '42', 'bon_etat', 28.00, true),
+('Nike', 'Sneakers', '42', 'bon_etat', 32.00, true),
+('Nike', 'Sneakers', '41', 'tres_bon_etat', 40.00, true),
+('Nike', 'Sneakers', '41', 'tres_bon_etat', 48.00, true),
+('Adidas', 'Sneakers', '42', 'tres_bon_etat', 35.00, true),
+('Adidas', 'Sneakers', '42', 'tres_bon_etat', 42.00, true),
+('Zara', 'Pull', 'M', 'tres_bon_etat', 12.00, true),
+('Zara', 'Pull', 'M', 'tres_bon_etat', 15.00, true),
+('Zara', 'Pull', 'M', 'bon_etat', 8.00, true),
+('Zara', 'Jean', '38', 'tres_bon_etat', 18.00, true),
+('Zara', 'Jean', '38', 'tres_bon_etat', 22.00, true),
+('H&M', 'Pull', 'L', 'tres_bon_etat', 8.00, true),
+('H&M', 'Pull', 'L', 'bon_etat', 5.00, true),
+('Levi''s', 'Jean', '32', 'tres_bon_etat', 28.00, true),
+('Levi''s', 'Jean', '32', 'tres_bon_etat', 35.00, true),
+('Levi''s', 'Jean', '34', 'bon_etat', 20.00, true);

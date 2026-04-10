@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #252525;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-mulish), 'Mulish', sans-serif;
+  --font-mono: var(--font-geist-mono);
+
+  /* Primary brand color (Frippio blue-violet) */
+  --color-primary: #4852e8;
+  --color-primary-hover: #3640d4;
+  --color-primary-light: #ebedff;
+  --color-primary-text: #4852e8;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Mulish', sans-serif;
+}
